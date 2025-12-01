@@ -1,0 +1,27 @@
+# before run mg
+source venv/bin/activate
+
+#run
+python manage.py runserver
+
+
+# Migration
+python manage.py makemigrations
+python manage.py migrate
+
+
+#Endpoint
+//schools
+http://127.0.0.1:8000/api/v1/schools/?format=json
+//classrooms
+http://127.0.0.1:8000/api/v1/classrooms/?format=json
+//students
+http://127.0.0.1:8000/api/v1/students/?format=json
+//classrooms
+http://127.0.0.1:8000/api/v1/teachers/format=json
+
+
+
+
+#Documentaion
+http://127.0.0.1:8000/swagger/
